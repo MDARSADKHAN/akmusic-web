@@ -1,0 +1,53 @@
+:root {
+  /* Shiny Translucent Black & Gold Glass Palette */
+  --bg-obsidian: #050506;
+  --bg-charcoal: #0d0b08;
+  --bg-surface: rgba(18, 15, 10, 0.56);
+  --bg-elevated: rgba(28, 23, 14, 0.64);
+  --bg-glass: rgba(14, 12, 8, 0.52);
+
+  --border-subtle: rgba(255, 224, 138, 0.16);
+  --border-strong: rgba(242, 196, 76, 0.3);
+  --border-gold: rgba(255, 214, 102, 0.58);
+
+  /* Molten Gold Accents */
+  --gold: #eab32e;
+  --gold-bright: #ffdf80;
+  --gold-accent: #f6c445;
+  --gold-deep: #a67110;
+  --gold-soft: rgba(234, 179, 46, 0.14);
+
+  --emerald: #22c55e;
+  --emerald-text: #76f7a5;
+  --emerald-soft: rgba(34, 197, 94, 0.14);
+  --danger: #f87171;
+  --info: #fbbf24;
+
+  --text-primary: #fbf7ee;
+  --text-secondary: #cdc4b4;
+  --text-muted: #988c79;
+
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --shadow-card:
+    0 18px 46px rgba(0, 0, 0, 0.62),
+    inset 0 1px 0 rgba(255, 233, 166, 0.24);
+  --shadow-hover:
+    0 24px 60px rgba(0, 0, 0, 0.78),
+    0 0 28px rgba(234, 179, 46, 0.22),
+    inset 0 1px 0 rgba(255, 235, 173, 0.45);
+  --shadow-gold: 0 12px 32px rgba(234, 179, 46, 0.34);
+
+  --glass-blur: blur(22px) saturate(165%);
+
+  --container: 1220px;
+  --nav-height: 76px;
+}

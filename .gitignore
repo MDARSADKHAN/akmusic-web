@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment secrets
+.env
+server/.env
+client/.env
+
+# Build output (rebuilt automatically on deploy)
+client/dist/
+
+# Local fallback data & logs
+server/src/data/enquiries-fallback.json
+*.log
+.DS_Store
+Thumbs.db
